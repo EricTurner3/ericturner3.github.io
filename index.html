@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eric Turner · GitHub Projects</title>
+  <meta name="description" content="Project pages for Eric Turner's GitHub repositories.">
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+    main { width: 100%; max-width: 520px; }
+    h1 { font-size: 1.6rem; font-weight: 600; margin-bottom: .35rem; }
+    p.sub { color: var(--muted); margin-bottom: 2rem; }
+    ul { list-style: none; display: grid; gap: .75rem; }
+    a.card {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      color: var(--text);
+      text-decoration: none;
+      transition: border-color .15s, transform .15s;
+    }
+    a.card:hover, a.card:focus-visible {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+      outline: none;
+    }
+    .title { font-weight: 600; color: var(--accent); }
+    .desc { font-size: .9rem; color: var(--muted); margin-top: .2rem; }
+    footer { margin-top: 2rem; font-size: .8rem; color: var(--muted); text-align: center; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Eric Turner</h1>
+    <p class="sub">You've reached my GitHub Pages root. Pick a destination:</p>
+
+    <ul>
+      <li>
+        <a class="card" href="https://ericturner.it">
+          <div class="title">blog.ericturner.it</div>
+          <div class="desc">Main blog site</div>
+        </a>
+      </li>
+      <li>
+        <a class="card" href="https://hackbook.ericturner.it">
+          <div class="title">hackbook.ericturner.it</div>
+          <div class="desc">pentesting notes</div>
+        </a>
+      </li>
+      <li>
+        <a class="card" href="https://github.com/ericturner3">
+          <div class="title">GitHub profile</div>
+          <div class="desc">github.com/ericturner3</div>
+        </a>
+      </li>
+      <li>
+        <a class="card" href="https://github.ericturner.it/s550-canbus">
+          <div class="title">s550-canbus</div>
+          <div class="desc">S550 Mustang CAN bus project (GitHub Pages)</div>
+        </a>
+      </li>
+    </ul>
+
+    <footer>github.ericturner.it</footer>
+  </main>
+</body>
+</html>
